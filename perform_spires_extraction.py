@@ -115,10 +115,9 @@ parser = argparse.ArgumentParser(description="Perform OntoGPT triples extraction
 parser.add_argument("-m", "--model", type=str, default="ollama/qwen3:8b", help="The LLM that OntoGPT should utilise for extraction.") # First argument is to specify what model should be used. All models will iterate through all templates so an argument for that specifically is excluded.
 # List of models that have been used in this experiment:
 # ollama/mistral-nemo:12b
-# ollama/llama3.1:8b
 # ollama/qwen3:8b
-# ollama/phi4-mini:latest
 # ollama/deepseek-r1:8b
+# ollama/gemma3:4b
 parser.add_argument("-n", "--num-samples", type=int, default=10, help="How many samples from each class should be used for evaluation?") # Second argument is to specify how many samples of each class should be used. Default is 10.
 args = parser.parse_args()
 print(f"Using model: {args.model}, selecting {args.num_samples} samples across each class")
